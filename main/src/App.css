@@ -1,0 +1,33 @@
+
+* {
+  transition: 1.2s;
+  text-align: center;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  background: linear-gradient(to bottom, rgba(255,255,255, .8) 45%, rgba(0,0,0, .6) 80%);
+}
+
+h1{
+  text-align: center;
+  color: black;
+}
+
+.timao {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 18%;
+}
+
+.nike {
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  width: 15%;
+}
